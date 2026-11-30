@@ -1,0 +1,6 @@
+# WoW Addon Updater - Requirements
+# Standard library only (tkinter, json, os, shutil, zipfile, threading, re, datetime, pathlib, urllib, configparser)
+# No external dependencies needed for core functionality
+
+# Optional: For building executable
+# pyinstaller>=6.0.0
